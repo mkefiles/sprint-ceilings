@@ -1,0 +1,345 @@
+/*
+ * Author: Mike Files
+ * Description: This is a mobile-first layout
+ */
+
+/*
+ * SECTION: Sass Variables
+ */
+
+$mobile-padding-left: 25px;
+$mobile-padding-right: 25px;
+
+$black: rgb(18, 20, 24);
+$gray-reg: rgb(225, 227, 229);
+$gray-lt: rgb(244, 245, 247);
+$gray-dk: rgb(33, 39, 45);
+$sprint-gold: rgb(229, 206, 144);
+
+/*
+ * SECTION: Site-wide Styles (and Resets)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+h1 {
+    color: $sprint-gold;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.5;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.white {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+
+.hidden {
+    display: none;
+}
+
+/*
+ * SECTION: Component Styles
+ */
+.btn {
+    width: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+}
+
+.btn--gold {
+    background-color: $sprint-gold;
+}
+
+.btn--white {
+    background-color: white;
+}
+
+.icon {
+    height: 18px;
+    width: auto;
+}
+
+.icon-effect {
+    border: 2px solid $sprint-gold;
+    border-radius: 25px;
+    padding: 5px 5px;
+}
+
+.offering {
+    font-size: 10px;
+    background-color: $sprint-gold;
+    color: black;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 3px 7px 3px 7px;
+}
+
+
+/*
+ * SECTION: Mobile-first Styles
+ */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100vw;
+}
+
+main {
+    width: 100vw;
+}
+
+footer {
+    width: 100vw;
+}
+
+nav {
+    padding-left: $mobile-padding-left;
+    padding-right: $mobile-padding-right;
+    background-color: $black;
+    height: 100%;
+}
+
+section {
+    padding-left: $mobile-padding-left;
+    padding-right: $mobile-padding-right;
+}
+
+nav {
+    background-color: $black;
+}
+
+#nav__mobile--closed {
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .nav__container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+#nav__mobile--opened {
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    .nav__mobile {
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100vw;
+        gap: 25px;
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            li {
+                text-align: center;
+                font-weight: bold;
+                font-size: 16px;
+                a {
+                    text-decoration: none;
+                    color: $sprint-gold;
+                }
+            }
+        }
+    }
+}
+
+#nav__desktop {
+    display: none;
+}
+
+#jumbotron {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('../../assets/img--ceiling_mobile.jpg') center / cover no-repeat;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .jumbotron__desc {
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+        color: white;
+    }
+    .jumbotron__btns {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
+
+#about {
+    background-color: $gray-reg;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .about__title {
+        text-align: center;
+    }
+    .about__desc {
+        text-align: center;
+    }
+}
+
+#areas {
+    background-color: $gray-lt;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .areas__title {
+        text-align: center;
+    }
+    .areas__desc {
+        text-align: center;
+    }
+    .areas__offerings {
+        text-align: center;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 7px;
+        justify-content: center;
+    }
+}
+
+#gallery {
+    height: 400px;
+    background-color: white;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    .gallery__title {
+        text-align: center;
+    }
+    .gallery__photos {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+#contact {
+    background-color: $gray-dk;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .contact__title {
+        text-align: center;
+        color: white;
+    }
+    .contact__form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        .form__input {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            input, textarea {
+                padding: 7px 5px 7px 5px;
+                border: 1px solid gray;
+                border-radius: 5px;
+            }
+            textarea {
+                resize: none;
+                height: 5lh;
+            }
+            label {
+                font-size: 10px;
+                color: $gray-dk;
+            }
+        }
+        .form__button {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+    }
+}
+
+#footer {
+    background-color: $black;
+    height: 100%;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .footer__logo {
+        display: grid;
+        place-items: center;
+        height: 75px;
+        img {
+            height: 75px;
+            width: auto;
+        }
+    }
+    .footer__address {
+        color: $sprint-gold;
+        font-size: 10px;
+        font-weight: bold;
+        text-align: center;
+    }
+    .footer__contact {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+        img {
+            height: 25px;
+            width: 25px;
+        }
+    }
+}
+
+/*
+ * SECTION: Tablet Styles
+ */
+
+/*
+ * SECTION: Desktop Styles
+ */
