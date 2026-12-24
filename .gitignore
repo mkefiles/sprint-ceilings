@@ -1,4 +1,4 @@
-# Python-generated files
+# NOTE: Python-generated Files
 __pycache__/
 *.py[oc]
 build/
@@ -6,5 +6,11 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
+# NOTE: Virtual Environments
 .venv
+
+# NOTE: Heavy-weight Raw Documents
+/assets/_raw--icon_set.afdesign
+/assets/_raw--gallery_set.afphoto
+/assets/_gallery--dimensions_and_locations.numbers
+_raw--gallery_animation.hype/
