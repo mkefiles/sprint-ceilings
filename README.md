@@ -2,10 +2,6 @@
 
 ## TODO
 
-- Build out CSS for Tablet and Desktop
-  - Mobile :: `360 x 800` || `390 x 844`
-  - Tablet :: `768 x 1024`
-  - Desktop :: `1920 x 1080`
 - Convert to Python
 - Add logic for contact form
 

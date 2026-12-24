@@ -147,7 +147,7 @@ nav {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100%;
+  height: 100vh;
   width: 100vw;
   gap: 25px;
 }
@@ -232,17 +232,51 @@ nav {
 }
 
 #gallery {
-  height: 400px;
   background-color: white;
   padding-top: 100px;
   padding-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 #gallery .gallery__title {
   text-align: center;
 }
-#gallery .gallery__photos {
+#gallery .gallery__images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 16px;
+}
+#gallery .gallery__images img {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+#image_viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.9);
+  height: 100%;
+  width: 100%;
+}
+#image_viewer .image_viewer__container {
+  width: 100%;
+  height: 100%;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+#image_viewer .subject_image {
+  width: 85%;
+  height: auto;
+  border-radius: 15px;
 }
 
 #contact {
@@ -324,8 +358,133 @@ nav {
 /*
  * SECTION: Tablet Styles
  */
+@media (min-width: 768px) {
+  nav, section {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+  #jumbotron {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/img--ceiling_tablet--portrait.jpg") center / cover no-repeat;
+  }
+  #jumbotron .jumbotron__btns {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  #gallery .gallery__images {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  #gallery .gallery__images img {
+    height: 200px;
+  }
+  #image_viewer .image_viewer__container {
+    gap: 25px;
+  }
+  #image_viewer .subject_image {
+    width: 85%;
+    height: auto;
+    border-radius: 15px;
+  }
+}
+@media (min-width: 1024px) {
+  nav, section {
+    padding-left: 175px;
+    padding-right: 175px;
+  }
+  #jumbotron {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/img--ceiling_tablet--landscape.jpg") center / cover no-repeat;
+  }
+  #jumbotron .jumbotron__btns {
+    gap: 25px;
+  }
+  #gallery .gallery__images {
+    grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+    gap: 20px;
+  }
+  #gallery .gallery__images img {
+    height: 225px;
+  }
+}
 /*
  * SECTION: Desktop Styles
  */
+@media (min-width: 1280px) {
+  nav, section {
+    padding-left: 250px;
+    padding-right: 250px;
+  }
+  #nav__mobile--closed, #nav__mobile--opened {
+    display: none;
+  }
+  #nav__desktop {
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  #nav__desktop .nav__container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  #nav__desktop .nav__container ul {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #nav__desktop .nav__container ul li {
+    text-align: center;
+  }
+  #nav__desktop .nav__container ul li a {
+    text-decoration: none;
+    color: rgb(229, 206, 144);
+  }
+  #gallery .gallery__images {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  #gallery .gallery__images img {
+    height: 250px;
+  }
+}
+@media (min-width: 1366px) {
+  nav, section {
+    padding-left: 300px;
+    padding-right: 300px;
+  }
+  #gallery .gallery__images {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  #gallery .gallery__images img {
+    height: 250px;
+  }
+}
+@media (min-width: 1920px) {
+  nav, section {
+    padding-left: 300px;
+    padding-right: 300px;
+  }
+  #gallery .gallery__images {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+  #gallery .gallery__images img {
+    height: 300px;
+  }
+}
+@media (orientation: landscape) {
+  #image_viewer .subject_image {
+    height: 75%;
+    width: auto;
+    border-radius: 15px;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
