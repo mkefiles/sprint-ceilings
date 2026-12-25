@@ -1,0 +1,24 @@
+{
+  "name": "sprint-ceilings",
+  "version": "1.0.0",
+  "description": "Simple small-business website for Sprint Ceilings.",
+  "homepage": "https://github.com/mkefiles/sprint-ceilings#readme",
+  "bugs": {
+    "url": "https://github.com/mkefiles/sprint-ceilings/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mkefiles/sprint-ceilings.git"
+  },
+  "license": "ISC",
+  "author": "Mike Files",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

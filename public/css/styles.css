@@ -174,7 +174,7 @@ nav {
 }
 
 #jumbotron {
-  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/img--ceiling_mobile.jpg") center / cover no-repeat;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../imgs/img--ceiling_mobile.jpg") center / cover no-repeat;
   padding-top: 100px;
   padding-bottom: 100px;
   display: flex;
@@ -364,7 +364,7 @@ nav {
     padding-right: 100px;
   }
   #jumbotron {
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/img--ceiling_tablet--portrait.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../imgs/img--ceiling_tablet--portrait.jpg") center / cover no-repeat;
   }
   #jumbotron .jumbotron__btns {
     display: flex;
@@ -395,7 +395,7 @@ nav {
     padding-right: 175px;
   }
   #jumbotron {
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/img--ceiling_tablet--landscape.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../imgs/img--ceiling_tablet--landscape.jpg") center / cover no-repeat;
   }
   #jumbotron .jumbotron__btns {
     gap: 25px;

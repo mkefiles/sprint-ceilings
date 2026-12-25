@@ -4,24 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sprint Ceilings</title>
-    <link rel="stylesheet" href="styles/styles.css">
-    
-    <!-- Head-tag for Tumult Hype -->
-    <meta name="viewport" content="user-scalable=yes, width=375" />
-    <meta name="viewport" content="user-scalable=yes, initial-scale=1.0, width=device-width" />
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" type="image/x-icon" href="./imgs/svg--favicon.svg">
+
+    <!-- NOTE: Open Graph (Facebook, LinkedIn, Slack, iMessage, etc.) -->
+    <meta property="og:title" content="Sprint Ceilings" />
+    <meta property="og:description" content="The Ceiling Guy!" />
+    <meta property="og:image" content="https://sprintceilings.com/imgs/img--social_media.jpg" />
+    <meta property="og:url" content="https://sprintceilings.com" />
+    <meta property="og:type" content="website" />
+
+    <!-- NOTE: X (Twitter) Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sprint Ceilings" />
+    <meta name="twitter:description" content="The Ceiling Guy!" />
+    <meta name="twitter:image" content="https://sprintceilings.com/imgs/img--social_media.jpg" />
 </head>
 <body>
     <header>
         <nav id="nav__mobile--closed">
             <!-- Navigation -->
             <div class="nav__container">
-                <img src="../assets/svg--sprint_title.svg" alt="Sprint Ceilings Logo" class="icon">
-                <img id="nav-open" src="../assets/svg--menu_close.svg" alt="Menu Icon (Closed)" class="icon">
+                <img src="./imgs/svg--sprint_title.svg" alt="Sprint Ceilings Logo" class="icon">
+                <img id="nav-open" src="./imgs/svg--menu_close.svg" alt="Menu Icon (Closed)" class="icon">
             </div>
         </nav>
         <nav id="nav__mobile--opened" class="hidden">
             <div class="nav__mobile">
-                <img id="nav-close" src="../assets/svg--menu_open.svg" alt="Menu Icon (Open)" class="icon icon-effect">
+                <img id="nav-close" src="./imgs/svg--menu_open.svg" alt="Menu Icon (Open)" class="icon icon-effect">
                 <ul>
                     <li><a class="navLink" href="#service-areas">Service Areas</a></li>
                     <li><a class="navLink" href="#view-gallery">Gallery</a></li>
@@ -31,7 +41,7 @@
         </nav>
         <nav id="nav__desktop">
             <div class="nav__container">
-                <img src="../assets/svg--sprint_title.svg" alt="Sprint Ceilings Logo" class="icon">
+                <img src="./imgs/svg--sprint_title.svg" alt="Sprint Ceilings Logo" class="icon">
                 <ul>
                     <li><a class="navLink" href="#service-areas">Service Areas</a></li>
                     <li><a class="navLink" href="#view-gallery">Gallery</a></li>
@@ -93,17 +103,17 @@
                 <h2 id="view-gallery">Gallery</h2>
             </div>
             <div class="gallery__images">
-                <img class="galleryImg" src="../assets/img--gallery_01.jpg" alt="Gallery Image">
-                <img class="galleryImg" src="../assets/img--gallery_02.jpg" alt="Gallery Image">
-                <img class="galleryImg" src="../assets/img--gallery_03.jpg" alt="Gallery Image">
-                <img class="galleryImg" src="../assets/img--gallery_04.jpg" alt="Gallery Image">
-                <img class="galleryImg" src="../assets/img--gallery_05.jpg" alt="Gallery Image">
-                <img class="galleryImg" src="../assets/img--gallery_06.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_01.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_02.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_03.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_04.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_05.jpg" alt="Gallery Image">
+                <img class="galleryImg" src="./imgs/img--gallery_06.jpg" alt="Gallery Image">
             </div>
             <div id="image_viewer" class="hidden"> <!--  -->
                 <div class="image_viewer__container">
-                    <img id="update-image" class="subject_image" src="../assets/img--gallery_01.jpg" alt="Gallery Image">
-                    <img id="img-close" class="icon icon-effect" src="../assets/svg--menu_open.svg" alt="Close Icon">
+                    <img id="update-image" class="subject_image" src="./imgs/img--gallery_01.jpg" alt="Gallery Image">
+                    <img id="img-close" class="icon icon-effect" src="./imgs/svg--menu_open.svg" alt="Close Icon">
                 </div>
             </div>
         </section>
@@ -138,24 +148,25 @@
     <footer>
         <section id="footer">
             <div class="footer__logo">
-                <img src="../assets/svg--sprint_full.svg" alt="Sprint Ceilings Image">
+                <img src="./imgs/svg--sprint_full.svg" alt="Sprint Ceilings Image">
             </div>
             <div class="footer__address">
                 <p>152 Elm St Ste 1, Bridgewater, MA 02324</p>
             </div>
             <div class="footer__contact">
                 <a href="https://www.facebook.com/SprintCeilingCo/" target="_blank">
-                    <img src="../assets/svg--contact_facebook.svg" alt="Facebook Icon">
+                    <img src="./imgs/svg--contact_facebook.svg" alt="Facebook Icon">
                 </a>
                 <a href="tel:+15085803900">
-                    <img src="../assets/svg--contact_phone.svg" alt="Phone Icon">
+                    <img src="./imgs/svg--contact_phone.svg" alt="Phone Icon">
                 </a>
                 <a href="mailto:sprintceilings@gmail.com">
-                    <img src="../assets/svg--contact_email.svg" alt="Email Icon">
+                    <img src="./imgs/svg--contact_email.svg" alt="Email Icon">
                 </a>
             </div>
         </section>
     </footer>
-    <script src="../static-site/scripts/scripts.js"></script>
+    <script src="./js/scripts.js"></script>
+    <!-- public/js/scripts.js -->
 </body>
 </html>
