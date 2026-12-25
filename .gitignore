@@ -4,3 +4,4 @@
 /assets/_gallery--dimensions_and_locations.numbers
 
 /node_modules/*
+.env

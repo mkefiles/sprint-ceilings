@@ -3,17 +3,12 @@
 ## TODO
 
 - Add logic for contact form
-- Add imagery to GitHub Readme
-- Ensure Social Media imagery works:
-  - https://www.opengraph.xyz/
-  - https://developers.facebook.com/tools/debug/
-  - https://www.linkedin.com/post-inspector/
-  - Note:
-    - Not sure if the URL should/not contain `www.`
+- Install dependencies on server
+- Add link to website in ReadMe
 
 ## About
 
-A business website for an acoustical ceiling company.
+A [business website](https://sprintceilings.com) for an acoustical ceiling company.
 
 The site is built with the following tech-stack:
 
@@ -28,6 +23,7 @@ It is hosted using [Hosting](https://hosting.com).
 
 1. `npm init`
 2. `npm install express`
+3. `npm install nodemailer dotenv`
 
 ## Commands
 
