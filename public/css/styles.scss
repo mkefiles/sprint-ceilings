@@ -341,6 +341,16 @@ nav {
             display: flex;
             flex-direction: row;
             justify-content: center;
+            align-items: center;
+        }
+    }
+    .contact__message {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        span {
+            text-align: center;
+            color: white;
         }
     }
 }

@@ -318,6 +318,16 @@ nav {
   display: flex;
   flex-direction: row;
   justify-content: center;
+  align-items: center;
+}
+#contact .contact__message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#contact .contact__message span {
+  text-align: center;
+  color: white;
 }
 
 #footer {

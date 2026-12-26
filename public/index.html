@@ -123,7 +123,7 @@
             <div class="contact__title">
                 <h2 id="contact-us">Contact</h2>
             </div>
-            <form class="contact__form">
+            <form id="contact-form" class="contact__form" action="/contact" method="POST">
                 <div class="form__input">
                     <input type="text" name="name" id="name" placeholder="John Doe" required>
                     <label for="name">Name</label>
@@ -143,6 +143,9 @@
                     <button type="submit" class="btn btn--gold">Send</button>
                 </div>
             </form>
+            <div class="contact__message">
+                <span id="form-output"></span>
+            </div>
         </section>
     </main>
     <footer>

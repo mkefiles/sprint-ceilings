@@ -3,5 +3,8 @@
 /assets/_raw--gallery_set.afphoto
 /assets/_gallery--dimensions_and_locations.numbers
 
+# NOTE: Misc. docs and dirs to ignore
 /node_modules/*
 .env
+**/.DS_Store
+.DS_Store
